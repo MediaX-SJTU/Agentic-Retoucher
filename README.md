@@ -7,16 +7,13 @@ Shaocheng Shen, Jianfeng Liang, Chunlei Cai, Cong Geng, Huiyu Duan, Xiaoyun Zhan
 
 ## Some Information
 
-[Project Page](https://mediax-sjtu.github.io/Agentic-Retoucher/) $\cdot$ [arxiv](https://arxiv.org/abs/2601.02046) $\cdot$ [Datasets](https://huggingface.co/datasets/Epiphany10086/GenBlemish-27K)
+[Project Page](https://shaochengshen.github.io/GaussFlaw/) $\cdot$ [arxiv](https://arxiv.org/pdf/2611.02767) $\cdot$ [Datasets]()
 
 ## Citation
 
-    @misc{shen2026agenticretouchertexttoimagegeneration,
-          title={Agentic Retoucher for Text-To-Image Generation}, 
-          author={Shaocheng Shen and Jianfeng Liang and Chunlei Cai and Cong Geng and Huiyu Duan and Xiaoyun Zhang and Qiang Hu and Guangtao Zhai},
-          year={2026},
-          eprint={2601.02046},
-          archivePrefix={arXiv},
-          primaryClass={cs.CV},
-          url={https://arxiv.org/abs/2601.02046}, 
+    @article{shen2026gaussflaw,
+      title={GaussFlaw: Fine-Grained Perceptual Diagnosis for 3D Gaussian Splatting},
+      author={Shen, Shaocheng and Zheng, Zihan and Li, Kejin and Liu, Lu and Zhang, Xiaoyun and Hu, Qiang and Zhang, Wenjun},
+      journal={arXiv preprint arXiv:2611.02767},
+      year={2026}
     }
